@@ -1,0 +1,8 @@
+Jan 10 10:01:01 server sshd[123]: Accepted password for user from 10.0.0.5 port 22 ssh2
+Jan 10 10:02:15 server sshd[124]: Failed password for root from 192.168.1.100 port 22 ssh2
+Jan 10 10:02:18 server sshd[124]: Failed password for root from 192.168.1.100 port 22 ssh2
+Jan 10 10:02:21 server sshd[124]: Failed password for root from 192.168.1.100 port 22 ssh2
+Jan 10 10:02:24 server sshd[124]: Failed password for root from 192.168.1.100 port 22 ssh2
+Jan 10 10:05:00 server sshd[125]: Accepted password for admin from 10.0.0.6 port 22 ssh2
+Jan 10 10:10:00 server sshd[126]: Failed password for admin from 45.33.22.11 port 22 ssh2
+Jan 10 10:12:00 server sshd[127]: Failed password for test from 192.168.1.100 port 22 ssh2
